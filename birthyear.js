@@ -4,7 +4,7 @@ const readline = require('readline').createInterface({
 });
 
 readline.question('What is your name? ', (userName) => {
-    readline.question('How are you? ', (userAge) => {
+    readline.question('How old are you? ', (userAge) => {
         userAge = Number(userAge);
         let currentYear = new Date().getFullYear();
         let yearofBirth = currentYear - userAge;
